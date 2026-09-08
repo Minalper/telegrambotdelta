@@ -1,0 +1,15 @@
+services:
+  - type: worker
+    name: my-background-worker
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python worker.py
+    envVars:
+      - key: REDIS_URL
+        fromDatabase:
+          name: my-redis
+          property: connectionString
+      - key: DATABASE_URL
+        fromDatabase:
+          name: my-postgres
+          property: connectionString
