@@ -13,7 +13,7 @@ from auth_client import extract_ticket
 from main import solve_chain
 
 # ========== НАСТРОЙКИ ==========
-TOKEN = "8129126026:AAFarSaY4yr7NZGji--4M9_81hGhrFPOzGM"          # Замените на реальный токен
+TOKEN = ""          # Замените на реальный токен
 ADMIN_ID = 1967343712            # Замените на ваш Telegram ID
 
 KEYS_FILE = "keys_pool.txt"       # Файл с неиспользованными ключами
